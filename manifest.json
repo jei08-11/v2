@@ -1,0 +1,10 @@
+{
+  "name": "JEI ESTIRAR V2",
+  "short_name": "JEI ESTIRAR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#090d16",
+  "theme_color": "#090d16",
+  "description": "Panel gamer de ajustes JEI"
+}
